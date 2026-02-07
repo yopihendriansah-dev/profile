@@ -1,0 +1,723 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yopi Hendriansah | High-End Web Development Agency</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter & Outfit -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@700;800&display=swap" rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        h1, h2, h3, .font-heading { font-family: 'Outfit', sans-serif; }
+        
+        /* Custom Circuit/Grid Pattern for Tech Feel */
+        .hero-pattern {
+            background-color: #ffffff;
+            background-image:  radial-gradient(#e2e8f0 0.5px, transparent 0.5px), radial-gradient(#e2e8f0 0.5px, #ffffff 0.5px);
+            background-size: 20px 20px;
+            background-position: 0 0, 10px 10px;
+        }
+
+        .dev-card:hover .overlay {
+            opacity: 1;
+        }
+
+        .tech-gradient {
+            background: linear-gradient(135deg, #14B8A6 0%, #0D9488 100%);
+        }
+
+        .modal-landscape {
+            aspect-ratio: 16 / 9;
+            max-height: 70vh;
+        }
+    </style>
+</head>
+<body class="bg-white text-black antialiased">
+
+    <!-- NAVIGATION -->
+    <nav class="fixed top-0 w-full z-50 bg-white/80 backdrop-blur-md border-b border-gray-100">
+        <div class="container mx-auto px-6 h-16 flex justify-between items-center">
+            <div class="flex items-center gap-2 min-w-0">
+                <div class="tech-gradient p-1.5 rounded-lg shadow-lg shadow-teal-100">
+                    <i data-lucide="terminal" class="text-white w-5 h-5"></i>
+                </div>
+                <span class="text-base sm:text-xl font-bold tracking-tighter truncate">Yopi Hendriansah</span>
+            </div>
+            
+            <div class="hidden md:flex items-center gap-8">
+                <a href="#projects" class="text-gray-600 hover:text-black transition-colors font-medium">Proyek</a>
+                <a href="#services" class="text-gray-600 hover:text-black transition-colors font-medium">Layanan</a>
+                <a href="#stack" class="text-gray-600 hover:text-black transition-colors font-medium">Teknologi</a>
+                <a href="https://wa.me/6283116545674?text=Halo%20Yopi%2C%20saya%20ingin%20konsultasi%20gratis%20mengenai%20kebutuhan%20website%20saya." target="_blank" rel="noopener noreferrer" class="bg-black text-white px-6 py-2 rounded-full font-medium transition-all hover:bg-teal-600 shadow-md">
+                    Konsultasi Gratis
+                </a>
+            </div>
+            
+            <button id="mobile-menu-toggle" class="md:hidden text-black p-2 rounded-lg hover:bg-gray-100" aria-label="Buka menu" aria-controls="mobile-menu" aria-expanded="false">
+                <i data-lucide="menu" class="w-6 h-6"></i>
+            </button>
+        </div>
+        <div id="mobile-menu" class="md:hidden hidden border-t border-gray-100 bg-white/98 backdrop-blur-md shadow-lg">
+            <div class="container mx-auto px-6 py-5 flex flex-col gap-3">
+                <a href="#projects" class="text-gray-800 hover:text-black font-semibold py-2">Proyek</a>
+                <a href="#services" class="text-gray-800 hover:text-black font-semibold py-2">Layanan</a>
+                <a href="#stack" class="text-gray-800 hover:text-black font-semibold py-2">Teknologi</a>
+                <a href="https://wa.me/6283116545674?text=Halo%20Yopi%2C%20saya%20ingin%20konsultasi%20gratis%20mengenai%20kebutuhan%20website%20saya." target="_blank" rel="noopener noreferrer" class="bg-black text-white px-6 py-3 rounded-full font-semibold transition-all hover:bg-teal-600 shadow-md w-full text-center">
+                    Konsultasi Gratis
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section class="relative min-h-screen flex flex-col items-center justify-center text-center px-6 hero-pattern pt-16">
+        <div class="relative z-10 max-w-5xl animate-in fade-in slide-in-from-bottom-8 duration-1000">
+            <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full border border-teal-100 bg-teal-50 text-[#0D9488] text-sm font-semibold mb-8">
+                <i data-lucide="cpu" class="w-4 h-4"></i>
+                Scalable Software Solutions
+            </div>
+            
+            <h1 class="text-5xl md:text-8xl font-extrabold tracking-tight leading-[1.05] mb-8">
+                Bangun Masa Depan <span class="text-transparent bg-clip-text bg-gradient-to-r from-teal-600 to-teal-400">Digital</span> Anda
+            </h1>
+            
+            <p class="text-xl text-gray-600 max-w-3xl mx-auto mb-10 leading-relaxed">
+                Kami merancang dan mengembangkan aplikasi web berperforma tinggi, aman, dan skalabel yang disesuaikan dengan kebutuhan bisnis modern Anda.
+            </p>
+            
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+                <a href="#projects" class="w-full sm:w-auto bg-black text-white px-10 py-4 rounded-full font-bold text-lg hover:bg-teal-700 transition-all transform hover:scale-105 shadow-xl">
+                    Lihat Proyek Kami
+                </a>
+                <a href="https://wa.me/6283116545674?text=Halo%20Yopi%2C%20saya%20ingin%20menghubungi%20developer%20untuk%20membahas%20kebutuhan%20saya." target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto border border-gray-300 bg-white text-black px-10 py-4 rounded-full font-bold text-lg hover:bg-gray-50 transition-all">
+                    Hubungi Developer
+                </a>
+            </div>
+            
+            <div class="mt-16 pt-8 border-t border-gray-100 flex flex-wrap justify-center items-center gap-10 grayscale opacity-60">
+                <span class="font-bold text-2xl tracking-tighter">LARAVEL</span>
+                <span class="font-bold text-2xl tracking-tighter">FILAMENT</span>
+                <span class="font-bold text-2xl tracking-tighter">MYSQL</span>
+                <span class="font-bold text-2xl tracking-tighter">POSTGRESQL</span>
+                <span class="font-bold text-2xl tracking-tighter">FLUTTER</span>
+                <span class="font-bold text-2xl tracking-tighter">HTML</span>
+                <span class="font-bold text-2xl tracking-tighter">CSS</span>
+                <span class="font-bold text-2xl tracking-tighter">JAVASCRIPT</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- PORTFOLIO SECTION -->
+    <section id="projects" class="py-24 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="mb-16">
+                <h2 class="text-4xl font-extrabold mb-4">Case Studies</h2>
+                <p class="text-gray-600 text-lg">Solusi perangkat lunak nyata untuk tantangan bisnis yang kompleks.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-10">
+                <!-- Case Study 1 -->
+                <div id="ipn-gallery-card" class="dev-card group cursor-pointer" role="button" tabindex="0" aria-haspopup="dialog" aria-controls="ipn-gallery-modal">
+                    <div class="relative h-[220px] sm:h-[320px] lg:h-[400px] overflow-hidden rounded-[2.5rem] bg-gray-100 border border-gray-100">
+                        <img src="media/ipn/home.png" alt="Dashboard Platform" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105">
+                        <div class="overlay absolute inset-0 bg-black/80 flex flex-col justify-end p-10 opacity-0 transition-opacity duration-300 pointer-events-none">
+                            <h3 class="text-3xl font-bold text-white mb-2">Web Amil Zakat Infak dengan Payment Gateway</h3>
+                            <p class="text-gray-300 mb-6">Platform donasi zakat dan infak yang cepat, aman, terintegrasi payment gateway, serta menyediakan laporan transparan.</p>
+                            <div class="flex gap-2">
+                                <span class="px-3 py-1 bg-white/10 rounded-full text-xs text-white">Laravel</span>
+                                <span class="px-3 py-1 bg-white/10 rounded-full text-xs text-white">Filament</span>
+                                <span class="px-3 py-1 bg-white/10 rounded-full text-xs text-white">MySQL</span>
+                                <span class="px-3 py-1 bg-white/10 rounded-full text-xs text-white">Midtrans</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Case Study 2 -->
+                <div id="rm-gallery-card" class="dev-card group cursor-pointer" role="button" tabindex="0" aria-haspopup="dialog" aria-controls="rm-gallery-modal">
+                    <div class="relative h-[220px] sm:h-[320px] lg:h-[400px] overflow-hidden rounded-[2.5rem] bg-gray-100 border border-gray-100">
+                        <img src="media/rumahmakan/home.png" alt="E-commerce App" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105">
+                        <div class="overlay absolute inset-0 bg-black/80 flex flex-col justify-end p-10 opacity-0 transition-opacity duration-300 pointer-events-none">
+                            <h3 class="text-3xl font-bold text-white mb-2">Web Rumah Makan Simfony Rasa Alam</h3>
+                            <p class="text-gray-300 mb-6">Sistem e-commerce skala besar yang menangani 1jt+ transaksi bulanan.</p>
+                            <div class="flex gap-2">
+                                <span class="px-3 py-1 bg-white/10 rounded-full text-xs text-white">HTML</span>
+                                <span class="px-3 py-1 bg-white/10 rounded-full text-xs text-white">CSS</span>
+                                <span class="px-3 py-1 bg-white/10 rounded-full text-xs text-white">JavaScript</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section id="services" class="py-24 bg-gray-50">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row gap-16 items-start">
+                <div class="md:w-1/3">
+                    <h2 class="text-4xl font-extrabold mb-6 leading-tight">Teknologi Tepat, Bisnis Melesat</h2>
+                    <p class="text-gray-600 mb-8">Kami tidak hanya menulis kode; kami membangun fondasi digital yang membantu bisnis Anda beroperasi lebih cerdas.</p>
+                    <div class="p-6 bg-teal-600 rounded-3xl text-white">
+                        <p class="italic mb-4">"Yopi Hendriansah berhasil memigrasi sistem legacy kami ke cloud tanpa downtime sedikitpun."</p>
+                        <div class="flex items-center gap-3">
+                            <div class="w-10 h-10 rounded-full bg-teal-500"></div>
+                            <div>
+                                <p class="font-bold text-sm">Andi Wijaya</p>
+                                <p class="text-xs opacity-80">CTO at IPN</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="md:w-2/3 grid grid-cols-1 sm:grid-cols-2 gap-8">
+                    <!-- Service 1 -->
+                    <div class="p-8 bg-white rounded-[2rem] shadow-sm border border-gray-100 hover:shadow-xl transition-shadow">
+                        <i data-lucide="layers" class="text-teal-600 mb-6 w-10 h-10"></i>
+                        <h3 class="text-xl font-bold mb-3">Custom Web Apps</h3>
+                        <p class="text-gray-600 text-sm leading-relaxed">Pengembangan web app dengan Laravel, Filament, MySQL, PostgreSQL, Flutter, HTML, CSS, dan JavaScript.</p>
+                    </div>
+                    <!-- Service 2 -->
+                    <div class="p-8 bg-white rounded-[2rem] shadow-sm border border-gray-100 hover:shadow-xl transition-shadow">
+                        <i data-lucide="database" class="text-teal-600 mb-6 w-10 h-10"></i>
+                        <h3 class="text-xl font-bold mb-3">Backend & API</h3>
+                        <p class="text-gray-600 text-sm leading-relaxed">Arsitektur server yang kuat dan API yang aman untuk integrasi sistem tanpa hambatan.</p>
+                    </div>
+                    <!-- Service 3 -->
+                    <div class="p-8 bg-white rounded-[2rem] shadow-sm border border-gray-100 hover:shadow-xl transition-shadow">
+                        <i data-lucide="shield-check" class="text-teal-600 mb-6 w-10 h-10"></i>
+                        <h3 class="text-xl font-bold mb-3">Security Audit</h3>
+                        <p class="text-gray-600 text-sm leading-relaxed">Perlindungan data tingkat tinggi dan pemindaian kerentanan sistem secara berkala.</p>
+                    </div>
+                    <!-- Service 4 -->
+                    <div class="p-8 bg-white rounded-[2rem] shadow-sm border border-gray-100 hover:shadow-xl transition-shadow">
+                        <i data-lucide="cloud-lightning" class="text-teal-600 mb-6 w-10 h-10"></i>
+                        <h3 class="text-xl font-bold mb-3">Cloud DevOps</h3>
+                        <p class="text-gray-600 text-sm leading-relaxed">Optimasi infrastruktur cloud (AWS/GCP) untuk efisiensi biaya dan kecepatan.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TECH STACK MARQUEE (SIMULATED) -->
+    <section id="stack" class="py-20 border-y border-gray-100">
+        <div class="container mx-auto px-6 text-center">
+            <p class="text-sm font-bold text-gray-400 uppercase tracking-widest mb-10">Verified Technology Stack</p>
+            <div class="flex flex-wrap justify-center gap-12 items-center opacity-40">
+                <i data-lucide="github" class="w-12 h-12"></i>
+                <i data-lucide="file-code" class="w-12 h-12"></i>
+                <i data-lucide="git-merge" class="w-12 h-12"></i>
+                <i data-lucide="monitor" class="w-12 h-12"></i>
+                <i data-lucide="hard-drive" class="w-12 h-12"></i>
+                <i data-lucide="network" class="w-12 h-12"></i>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA SECTION -->
+    <section class="py-24">
+        <div class="container mx-auto px-6">
+            <div class="bg-black rounded-[3rem] p-12 md:p-20 text-center relative overflow-hidden">
+                <div class="absolute top-0 right-0 -mt-10 -mr-10 w-64 h-64 bg-teal-600 rounded-full blur-[100px] opacity-20"></div>
+                <div class="relative z-10">
+                    <h2 class="text-4xl md:text-6xl font-bold text-white mb-8">Siap Membangun Aplikasi Impian?</h2>
+                    <p class="text-gray-400 text-lg max-w-2xl mx-auto mb-12">Jadwalkan panggilan 15 menit untuk mendiskusikan kebutuhan teknis dan visi proyek Anda.</p>
+                    <a href="https://wa.me/6283116545674?text=Halo%20Yopi%2C%20saya%20ingin%20mulai%20diskusi%20proyek.%20Kapan%20bisa%20dihubungi%3F" target="_blank" rel="noopener noreferrer" class="bg-white text-black px-10 sm:px-12 py-4 sm:py-5 rounded-[2.5rem] font-bold text-lg sm:text-xl hover:bg-teal-500 hover:text-white transition-all shadow-2xl w-full sm:w-auto max-w-[260px] mx-auto text-center">
+                        Mulai Diskusi Proyek
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-white pt-20 pb-10 border-t border-gray-100">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row justify-between items-start gap-12 mb-20">
+                <div class="max-w-xs">
+                    <div class="flex items-center gap-2 mb-6">
+                        <div class="tech-gradient p-1.5 rounded-lg">
+                            <i data-lucide="terminal" class="text-white w-5 h-5"></i>
+                        </div>
+                        <span class="text-2xl font-bold tracking-tighter">Yopi Hendriansah</span>
+                    </div>
+                    <p class="text-gray-500">Membangun ekosistem digital yang tangguh untuk bisnis di seluruh Indonesia.</p>
+                </div>
+                
+                <div class="grid grid-cols-2 sm:grid-cols-3 gap-12">
+                    <div>
+                        <h4 class="font-bold mb-6">Solusi</h4>
+                        <ul class="space-y-4 text-gray-500 text-sm">
+                            <li><a href="#" class="hover:text-teal-600">Enterprise Web</a></li>
+                            <li><a href="#" class="hover:text-teal-600">E-commerce</a></li>
+                            <li><a href="#" class="hover:text-teal-600">SaaS Development</a></li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4 class="font-bold mb-6">Agensi</h4>
+                        <ul class="space-y-4 text-gray-500 text-sm">
+                            <li><a href="#" class="hover:text-teal-600">Tentang Kami</a></li>
+                            <li><a href="#" class="hover:text-teal-600">Blog Tech</a></li>
+                            <li><a href="#" class="hover:text-teal-600">Karir</a></li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4 class="font-bold mb-6">Kontak</h4>
+                        <ul class="space-y-4 text-gray-500 text-sm">
+                            <li><a href="#" class="hover:text-teal-600">LinkedIn</a></li>
+                            <li><a href="#" class="hover:text-teal-600">Github</a></li>
+                            <li><a href="#" class="hover:text-teal-600">Twitter</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="pt-8 border-t border-gray-100 flex flex-col md:row justify-between items-center gap-4 text-gray-400 text-xs font-medium">
+                <p>© 2024 Yopi Hendriansah Engineering. Built with Precision.</p>
+                <div class="flex gap-8">
+                    <a href="#" class="hover:text-black">Terms of Data Security</a>
+                    <a href="#" class="hover:text-black">SLA Agreement</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- IPN GALLERY MODAL -->
+    <div id="ipn-gallery-modal" class="fixed inset-0 z-50 hidden" role="dialog" aria-modal="true" aria-labelledby="ipn-gallery-title">
+        <div id="ipn-gallery-backdrop" class="absolute inset-0 bg-black/70"></div>
+        <div class="relative z-10 mx-auto h-full max-w-6xl px-6 py-12 flex items-center">
+            <div class="w-full rounded-[2rem] bg-white shadow-2xl overflow-hidden">
+                <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 px-8 py-6 border-b border-gray-100">
+                    <div>
+                        <h3 id="ipn-gallery-title" class="text-2xl font-bold text-gray-900">Galeri Tampilan IPN</h3>
+                        <p class="text-gray-500 text-sm">Klik di luar modal atau tombol tutup untuk kembali.</p>
+                    </div>
+                    <div class="flex items-center gap-3">
+                        <a href="https://lazipn.org" target="_blank" rel="noopener noreferrer" class="px-4 py-2 rounded-full bg-teal-600 text-white hover:bg-teal-700">
+                            Buka Website
+                        </a>
+                        <button id="ipn-gallery-close" type="button" class="px-4 py-2 rounded-full bg-gray-100 text-gray-700 hover:bg-gray-200">
+                            Tutup
+                        </button>
+                    </div>
+                </div>
+                <div class="p-6 sm:p-8">
+                    <div class="relative w-full modal-landscape rounded-2xl overflow-hidden bg-gray-100 border border-gray-100">
+                        <img id="ipn-gallery-image-current" src="media/ipn/home.png" alt="IPN Home" class="absolute inset-0 w-full h-full object-cover cursor-zoom-in">
+                        <img id="ipn-gallery-image-next" src="media/ipn/home.png" alt="" class="absolute inset-0 w-full h-full object-cover">
+                        <button id="ipn-gallery-prev" type="button" class="absolute left-4 top-1/2 -translate-y-1/2 bg-black/60 text-white p-3 rounded-full hover:bg-black/80" aria-label="Previous image">
+                            <i data-lucide="chevron-left" class="w-5 h-5"></i>
+                        </button>
+                        <button id="ipn-gallery-next" type="button" class="absolute right-4 top-1/2 -translate-y-1/2 bg-black/60 text-white p-3 rounded-full hover:bg-black/80" aria-label="Next image">
+                            <i data-lucide="chevron-right" class="w-5 h-5"></i>
+                        </button>
+                    </div>
+                    <p id="ipn-gallery-caption" class="mt-4 text-sm text-gray-500">1 / 4</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- IPN IMAGE VIEWER -->
+    <div id="ipn-viewer" class="fixed inset-0 z-[60] hidden" role="dialog" aria-modal="true" aria-labelledby="ipn-viewer-title">
+        <div id="ipn-viewer-backdrop" class="absolute inset-0 bg-black/80"></div>
+        <div class="relative z-10 h-full w-full flex items-center justify-center px-6 py-10">
+            <div class="w-full max-w-6xl">
+                <div class="flex items-center justify-between text-white mb-4">
+                    <h3 id="ipn-viewer-title" class="text-lg font-semibold">View Image</h3>
+                    <button id="ipn-viewer-close" type="button" class="px-4 py-2 rounded-full bg-white/10 hover:bg-white/20">Tutup</button>
+                </div>
+                <div class="relative w-full h-[70vh] sm:h-[78vh] overflow-hidden rounded-2xl bg-black">
+                    <img id="ipn-viewer-image" src="media/ipn/home.png" alt="IPN Home" class="w-full h-full object-contain transition-transform duration-200 ease-out">
+                    <div class="absolute right-4 bottom-4 flex gap-2">
+                        <button id="ipn-viewer-zoomout" type="button" class="px-3 py-2 rounded-full bg-white/10 text-white hover:bg-white/20">-</button>
+                        <button id="ipn-viewer-zoomin" type="button" class="px-3 py-2 rounded-full bg-white/10 text-white hover:bg-white/20">+</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- RUMAHMAKAN GALLERY MODAL -->
+    <div id="rm-gallery-modal" class="fixed inset-0 z-50 hidden" role="dialog" aria-modal="true" aria-labelledby="rm-gallery-title">
+        <div id="rm-gallery-backdrop" class="absolute inset-0 bg-black/70"></div>
+        <div class="relative z-10 mx-auto h-full max-w-6xl px-6 py-12 flex items-center">
+            <div class="w-full rounded-[2rem] bg-white shadow-2xl overflow-hidden">
+                <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 px-8 py-6 border-b border-gray-100">
+                    <div>
+                        <h3 id="rm-gallery-title" class="text-2xl font-bold text-gray-900">Galeri Tampilan Rumah Makan</h3>
+                        <p class="text-gray-500 text-sm">Klik di luar modal atau tombol tutup untuk kembali.</p>
+                    </div>
+                    <div class="flex items-center gap-3">
+                        <button id="rm-gallery-close" type="button" class="px-4 py-2 rounded-full bg-gray-100 text-gray-700 hover:bg-gray-200">
+                            Tutup
+                        </button>
+                    </div>
+                </div>
+                <div class="p-6 sm:p-8">
+                    <div class="relative w-full modal-landscape rounded-2xl overflow-hidden bg-gray-100 border border-gray-100">
+                        <img id="rm-gallery-image-current" src="media/rumahmakan/home.png" alt="Rumah Makan Home" class="absolute inset-0 w-full h-full object-cover cursor-zoom-in">
+                        <img id="rm-gallery-image-next" src="media/rumahmakan/home.png" alt="" class="absolute inset-0 w-full h-full object-cover">
+                        <button id="rm-gallery-prev" type="button" class="absolute left-4 top-1/2 -translate-y-1/2 bg-black/60 text-white p-3 rounded-full hover:bg-black/80" aria-label="Previous image">
+                            <i data-lucide="chevron-left" class="w-5 h-5"></i>
+                        </button>
+                        <button id="rm-gallery-next" type="button" class="absolute right-4 top-1/2 -translate-y-1/2 bg-black/60 text-white p-3 rounded-full hover:bg-black/80" aria-label="Next image">
+                            <i data-lucide="chevron-right" class="w-5 h-5"></i>
+                        </button>
+                    </div>
+                    <p id="rm-gallery-caption" class="mt-4 text-sm text-gray-500">1 / 4</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- RUMAHMAKAN IMAGE VIEWER -->
+    <div id="rm-viewer" class="fixed inset-0 z-[60] hidden" role="dialog" aria-modal="true" aria-labelledby="rm-viewer-title">
+        <div id="rm-viewer-backdrop" class="absolute inset-0 bg-black/80"></div>
+        <div class="relative z-10 h-full w-full flex items-center justify-center px-6 py-10">
+            <div class="w-full max-w-6xl">
+                <div class="flex items-center justify-between text-white mb-4">
+                    <h3 id="rm-viewer-title" class="text-lg font-semibold">View Image</h3>
+                    <button id="rm-viewer-close" type="button" class="px-4 py-2 rounded-full bg-white/10 hover:bg-white/20">Tutup</button>
+                </div>
+                <div class="relative w-full h-[70vh] sm:h-[78vh] overflow-hidden rounded-2xl bg-black">
+                    <img id="rm-viewer-image" src="media/rumahmakan/home.png" alt="Rumah Makan Home" class="w-full h-full object-contain transition-transform duration-200 ease-out">
+                    <div class="absolute right-4 bottom-4 flex gap-2">
+                        <button id="rm-viewer-zoomout" type="button" class="px-3 py-2 rounded-full bg-white/10 text-white hover:bg-white/20">-</button>
+                        <button id="rm-viewer-zoomin" type="button" class="px-3 py-2 rounded-full bg-white/10 text-white hover:bg-white/20">+</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Initialize Lucide Icons
+        lucide.createIcons();
+
+        const mobileMenuToggle = document.getElementById("mobile-menu-toggle");
+        const mobileMenu = document.getElementById("mobile-menu");
+
+        if (mobileMenuToggle && mobileMenu) {
+            mobileMenuToggle.addEventListener("click", () => {
+                const isOpen = !mobileMenu.classList.contains("hidden");
+                mobileMenu.classList.toggle("hidden");
+                mobileMenuToggle.setAttribute("aria-expanded", String(!isOpen));
+            });
+
+            mobileMenu.querySelectorAll("a").forEach((link) => {
+                link.addEventListener("click", () => {
+                    mobileMenu.classList.add("hidden");
+                    mobileMenuToggle.setAttribute("aria-expanded", "false");
+                });
+            });
+        }
+
+        const ipnGalleryCard = document.getElementById("ipn-gallery-card");
+        const ipnGalleryModal = document.getElementById("ipn-gallery-modal");
+        const ipnGalleryBackdrop = document.getElementById("ipn-gallery-backdrop");
+        const ipnGalleryClose = document.getElementById("ipn-gallery-close");
+        const ipnGalleryImageCurrent = document.getElementById("ipn-gallery-image-current");
+        const ipnGalleryImageNext = document.getElementById("ipn-gallery-image-next");
+        const ipnGalleryPrev = document.getElementById("ipn-gallery-prev");
+        const ipnGalleryNext = document.getElementById("ipn-gallery-next");
+        const ipnGalleryCaption = document.getElementById("ipn-gallery-caption");
+        const ipnViewer = document.getElementById("ipn-viewer");
+        const ipnViewerBackdrop = document.getElementById("ipn-viewer-backdrop");
+        const ipnViewerClose = document.getElementById("ipn-viewer-close");
+        const ipnViewerImage = document.getElementById("ipn-viewer-image");
+        const ipnViewerZoomIn = document.getElementById("ipn-viewer-zoomin");
+        const ipnViewerZoomOut = document.getElementById("ipn-viewer-zoomout");
+        const rmGalleryCard = document.getElementById("rm-gallery-card");
+        const rmGalleryModal = document.getElementById("rm-gallery-modal");
+        const rmGalleryBackdrop = document.getElementById("rm-gallery-backdrop");
+        const rmGalleryClose = document.getElementById("rm-gallery-close");
+        const rmGalleryImageCurrent = document.getElementById("rm-gallery-image-current");
+        const rmGalleryImageNext = document.getElementById("rm-gallery-image-next");
+        const rmGalleryPrev = document.getElementById("rm-gallery-prev");
+        const rmGalleryNext = document.getElementById("rm-gallery-next");
+        const rmGalleryCaption = document.getElementById("rm-gallery-caption");
+        const rmViewer = document.getElementById("rm-viewer");
+        const rmViewerBackdrop = document.getElementById("rm-viewer-backdrop");
+        const rmViewerClose = document.getElementById("rm-viewer-close");
+        const rmViewerImage = document.getElementById("rm-viewer-image");
+        const rmViewerZoomIn = document.getElementById("rm-viewer-zoomin");
+        const rmViewerZoomOut = document.getElementById("rm-viewer-zoomout");
+
+        const ipnGalleryItems = [
+            { src: "media/ipn/home.png", alt: "IPN Home" },
+            { src: "media/ipn/program.png", alt: "IPN Program" },
+            { src: "media/ipn/kategori.png", alt: "IPN Kategori" },
+            { src: "media/ipn/detail program.png", alt: "IPN Detail Program" }
+        ];
+        let ipnGalleryIndex = 0;
+
+        const renderIpnGallery = () => {
+            const item = ipnGalleryItems[ipnGalleryIndex];
+            ipnGalleryImageCurrent.src = item.src;
+            ipnGalleryImageCurrent.alt = item.alt;
+            ipnGalleryCaption.textContent = `${ipnGalleryIndex + 1} / ${ipnGalleryItems.length}`;
+        };
+
+        let ipnGalleryAnimating = false;
+        const slideToIndex = (nextIndex, direction) => {
+            if (ipnGalleryAnimating) return;
+            ipnGalleryAnimating = true;
+
+            const nextItem = ipnGalleryItems[nextIndex];
+            ipnGalleryImageNext.src = nextItem.src;
+            ipnGalleryImageNext.alt = nextItem.alt;
+
+            ipnGalleryImageCurrent.style.transition = "transform 300ms ease";
+            ipnGalleryImageNext.style.transition = "transform 300ms ease";
+
+            ipnGalleryImageCurrent.style.transform = "translateX(0)";
+            ipnGalleryImageNext.style.transform = `translateX(${direction * 100}%)`;
+
+            requestAnimationFrame(() => {
+                ipnGalleryImageCurrent.style.transform = `translateX(${direction * -100}%)`;
+                ipnGalleryImageNext.style.transform = "translateX(0)";
+            });
+
+            window.setTimeout(() => {
+                ipnGalleryIndex = nextIndex;
+                ipnGalleryImageCurrent.src = nextItem.src;
+                ipnGalleryImageCurrent.alt = nextItem.alt;
+                ipnGalleryImageCurrent.style.transition = "none";
+                ipnGalleryImageNext.style.transition = "none";
+                ipnGalleryImageCurrent.style.transform = "translateX(0)";
+                ipnGalleryImageNext.style.transform = "translateX(0)";
+                ipnGalleryCaption.textContent = `${ipnGalleryIndex + 1} / ${ipnGalleryItems.length}`;
+                ipnGalleryAnimating = false;
+            }, 300);
+        };
+
+        const rmGalleryItems = [
+            { src: "media/rumahmakan/home.png", alt: "Rumah Makan Home" },
+            { src: "media/rumahmakan/fasilitas.png", alt: "Rumah Makan Fasilitas" },
+            { src: "media/rumahmakan/kisah.png", alt: "Rumah Makan Kisah" },
+            { src: "media/rumahmakan/kontak.png", alt: "Rumah Makan Kontak" }
+        ];
+        let rmGalleryIndex = 0;
+
+        const renderRmGallery = () => {
+            const item = rmGalleryItems[rmGalleryIndex];
+            rmGalleryImageCurrent.src = item.src;
+            rmGalleryImageCurrent.alt = item.alt;
+            rmGalleryCaption.textContent = `${rmGalleryIndex + 1} / ${rmGalleryItems.length}`;
+        };
+
+        let rmGalleryAnimating = false;
+        const slideRmToIndex = (nextIndex, direction) => {
+            if (rmGalleryAnimating) return;
+            rmGalleryAnimating = true;
+
+            const nextItem = rmGalleryItems[nextIndex];
+            rmGalleryImageNext.src = nextItem.src;
+            rmGalleryImageNext.alt = nextItem.alt;
+
+            rmGalleryImageCurrent.style.transition = "transform 300ms ease";
+            rmGalleryImageNext.style.transition = "transform 300ms ease";
+
+            rmGalleryImageCurrent.style.transform = "translateX(0)";
+            rmGalleryImageNext.style.transform = `translateX(${direction * 100}%)`;
+
+            requestAnimationFrame(() => {
+                rmGalleryImageCurrent.style.transform = `translateX(${direction * -100}%)`;
+                rmGalleryImageNext.style.transform = "translateX(0)";
+            });
+
+            window.setTimeout(() => {
+                rmGalleryIndex = nextIndex;
+                rmGalleryImageCurrent.src = nextItem.src;
+                rmGalleryImageCurrent.alt = nextItem.alt;
+                rmGalleryImageCurrent.style.transition = "none";
+                rmGalleryImageNext.style.transition = "none";
+                rmGalleryImageCurrent.style.transform = "translateX(0)";
+                rmGalleryImageNext.style.transform = "translateX(0)";
+                rmGalleryCaption.textContent = `${rmGalleryIndex + 1} / ${rmGalleryItems.length}`;
+                rmGalleryAnimating = false;
+            }, 300);
+        };
+
+        let ipnViewerScale = 1;
+        const updateViewerScale = () => {
+            ipnViewerImage.style.transform = `scale(${ipnViewerScale})`;
+        };
+
+        const openIpnViewer = () => {
+            const item = ipnGalleryItems[ipnGalleryIndex];
+            ipnViewerImage.src = item.src;
+            ipnViewerImage.alt = item.alt;
+            ipnViewerScale = 1;
+            updateViewerScale();
+            ipnViewer.classList.remove("hidden");
+            document.body.classList.add("overflow-hidden");
+            ipnViewerClose.focus();
+        };
+
+        const closeIpnViewer = () => {
+            ipnViewer.classList.add("hidden");
+            document.body.classList.remove("overflow-hidden");
+            ipnGalleryImageCurrent.focus();
+        };
+
+        let rmViewerScale = 1;
+        const updateRmViewerScale = () => {
+            rmViewerImage.style.transform = `scale(${rmViewerScale})`;
+        };
+
+        const openRmViewer = () => {
+            const item = rmGalleryItems[rmGalleryIndex];
+            rmViewerImage.src = item.src;
+            rmViewerImage.alt = item.alt;
+            rmViewerScale = 1;
+            updateRmViewerScale();
+            rmViewer.classList.remove("hidden");
+            document.body.classList.add("overflow-hidden");
+            rmViewerClose.focus();
+        };
+
+        const closeRmViewer = () => {
+            rmViewer.classList.add("hidden");
+            document.body.classList.remove("overflow-hidden");
+            rmGalleryImageCurrent.focus();
+        };
+
+        const openIpnGallery = () => {
+            renderIpnGallery();
+            ipnGalleryModal.classList.remove("hidden");
+            document.body.classList.add("overflow-hidden");
+            ipnGalleryClose.focus();
+        };
+
+        const closeIpnGallery = () => {
+            ipnGalleryModal.classList.add("hidden");
+            document.body.classList.remove("overflow-hidden");
+            ipnGalleryCard.focus();
+        };
+
+        const openRmGallery = () => {
+            renderRmGallery();
+            rmGalleryModal.classList.remove("hidden");
+            document.body.classList.add("overflow-hidden");
+            rmGalleryClose.focus();
+        };
+
+        const closeRmGallery = () => {
+            rmGalleryModal.classList.add("hidden");
+            document.body.classList.remove("overflow-hidden");
+            rmGalleryCard.focus();
+        };
+
+        ipnGalleryCard.addEventListener("click", openIpnGallery);
+        ipnGalleryCard.addEventListener("keydown", (event) => {
+            if (event.key === "Enter" || event.key === " ") {
+                event.preventDefault();
+                openIpnGallery();
+            }
+        });
+
+        rmGalleryCard.addEventListener("click", openRmGallery);
+        rmGalleryCard.addEventListener("keydown", (event) => {
+            if (event.key === "Enter" || event.key === " ") {
+                event.preventDefault();
+                openRmGallery();
+            }
+        });
+
+        ipnGalleryPrev.addEventListener("click", () => {
+            const nextIndex = (ipnGalleryIndex - 1 + ipnGalleryItems.length) % ipnGalleryItems.length;
+            slideToIndex(nextIndex, -1);
+        });
+
+        ipnGalleryNext.addEventListener("click", () => {
+            const nextIndex = (ipnGalleryIndex + 1) % ipnGalleryItems.length;
+            slideToIndex(nextIndex, 1);
+        });
+
+        ipnGalleryImageCurrent.addEventListener("click", openIpnViewer);
+
+        rmGalleryPrev.addEventListener("click", () => {
+            const nextIndex = (rmGalleryIndex - 1 + rmGalleryItems.length) % rmGalleryItems.length;
+            slideRmToIndex(nextIndex, -1);
+        });
+
+        rmGalleryNext.addEventListener("click", () => {
+            const nextIndex = (rmGalleryIndex + 1) % rmGalleryItems.length;
+            slideRmToIndex(nextIndex, 1);
+        });
+
+        rmGalleryImageCurrent.addEventListener("click", openRmViewer);
+
+        ipnViewerZoomIn.addEventListener("click", () => {
+            ipnViewerScale = Math.min(3, ipnViewerScale + 0.2);
+            updateViewerScale();
+        });
+
+        ipnViewerZoomOut.addEventListener("click", () => {
+            ipnViewerScale = Math.max(1, ipnViewerScale - 0.2);
+            updateViewerScale();
+        });
+
+        ipnViewerBackdrop.addEventListener("click", closeIpnViewer);
+        ipnViewerClose.addEventListener("click", closeIpnViewer);
+
+        rmViewerZoomIn.addEventListener("click", () => {
+            rmViewerScale = Math.min(3, rmViewerScale + 0.2);
+            updateRmViewerScale();
+        });
+
+        rmViewerZoomOut.addEventListener("click", () => {
+            rmViewerScale = Math.max(1, rmViewerScale - 0.2);
+            updateRmViewerScale();
+        });
+
+        rmViewerBackdrop.addEventListener("click", closeRmViewer);
+        rmViewerClose.addEventListener("click", closeRmViewer);
+
+        ipnGalleryBackdrop.addEventListener("click", closeIpnGallery);
+        ipnGalleryClose.addEventListener("click", closeIpnGallery);
+        rmGalleryBackdrop.addEventListener("click", closeRmGallery);
+        rmGalleryClose.addEventListener("click", closeRmGallery);
+
+        document.addEventListener("keydown", (event) => {
+            if (!ipnGalleryModal.classList.contains("hidden")) {
+                if (event.key === "ArrowLeft") {
+                    const nextIndex = (ipnGalleryIndex - 1 + ipnGalleryItems.length) % ipnGalleryItems.length;
+                    slideToIndex(nextIndex, -1);
+                }
+                if (event.key === "ArrowRight") {
+                    const nextIndex = (ipnGalleryIndex + 1) % ipnGalleryItems.length;
+                    slideToIndex(nextIndex, 1);
+                }
+            }
+            if (!rmGalleryModal.classList.contains("hidden")) {
+                if (event.key === "ArrowLeft") {
+                    const nextIndex = (rmGalleryIndex - 1 + rmGalleryItems.length) % rmGalleryItems.length;
+                    slideRmToIndex(nextIndex, -1);
+                }
+                if (event.key === "ArrowRight") {
+                    const nextIndex = (rmGalleryIndex + 1) % rmGalleryItems.length;
+                    slideRmToIndex(nextIndex, 1);
+                }
+            }
+            if (!rmViewer.classList.contains("hidden") && event.key === "Escape") {
+                closeRmViewer();
+            } else if (!ipnViewer.classList.contains("hidden") && event.key === "Escape") {
+                closeIpnViewer();
+            } else if (!ipnGalleryModal.classList.contains("hidden") && event.key === "Escape") {
+                closeIpnGallery();
+            } else if (!rmGalleryModal.classList.contains("hidden") && event.key === "Escape") {
+                closeRmGallery();
+            }
+        });
+    </script>
+</body>
+</html>
